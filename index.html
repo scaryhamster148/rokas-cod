@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>급식부대</title>
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #15181c; overflow: hidden; touch-action: none; overscroll-behavior: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+      body { position: fixed; inset: 0; height: 100dvh; }
+      #game { width: 100%; height: 100%; }
+      canvas { display: block; image-rendering: pixelated; }
+      #rotate { display: none; position: fixed; inset: 0; background: #15181c; color: #e8e0ff; font: 600 18px/1.5 -apple-system, sans-serif; align-items: center; justify-content: center; text-align: center; z-index: 10; }
+      @media (orientation: portrait) and (max-width: 900px) { #rotate { display: flex; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Dg0JtkvS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-nG9zn9Zd.css">
+  </head>
+  <body>
+    <div id="rotate">📱↻<br />가로로 돌려주세요</div>
+    <div id="game"></div>
+  </body>
+</html>
